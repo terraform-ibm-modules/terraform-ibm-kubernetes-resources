@@ -5,11 +5,11 @@ terraform {
   required_providers {
     ibm = {
       source  = "IBM-Cloud/ibm"
-      version = "2.9.0"
+      version = "2.10.1"
     }
     kubernetes = {
       source  = "hashicorp/kubernetes"
-      version = ">= 3.5.0, < 4.0.0"
+      version = ">= 3.6.0, < 4.0.0"
     }
   }
 }
